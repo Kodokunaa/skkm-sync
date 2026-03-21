@@ -2,9 +2,10 @@ import { Navbar } from "../../components/Navbar";
 import { SectionTitle } from "../../components/SectionTitle";
 
 const videoList = [
-  { id: "v1", title: "2026 Night Ops Highlights", embed: "https://www.youtube.com/embed/OgkXnjBqXX4" },
-  { id: "v2", title: "Behind the Scenes: Team Prep", embed: "https://www.youtube.com/embed/eU4d7n2QMlw" },
-  { id: "v3", title: "Strategy Breakdown: Finals", embed: "https://www.youtube.com/embed/5yT2q7d5FsI" },
+  { id: "v1",
+    title: "Are You the Next One?",
+    embed: "https://www.facebook.com/reel/1488650722929108"
+  },
 ];
 
 export default function VideosPage() {

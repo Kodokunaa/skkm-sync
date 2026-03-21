@@ -13,13 +13,10 @@ export default function ContactPage() {
             <h3 className="text-xl font-semibold text-slate-900 dark:text-white">Reach Us</h3>
             <ul className="mt-4 space-y-3 text-slate-700 dark:text-zinc-300">
               <li>
-                <strong>Email:</strong> <span className="text-slate-900 dark:text-white">hello@skkmarena.gg</span>
+                <strong>Email:</strong> <span className="text-slate-900 dark:text-white">skkm2026.avp@gmail.com</span>
               </li>
               <li>
-                <strong>Phone:</strong> <span className="text-slate-900 dark:text-white">+1 (555) 123-4567</span>
-              </li>
-              <li>
-                <strong>Address:</strong> <span className="text-slate-900 dark:text-white">329 Champion Ave, Suite 210, Phoenix, AZ</span>
+                <strong>Phone:</strong> <span className="text-slate-900 dark:text-white">123-456-789</span>
               </li>
             </ul>
           </div>

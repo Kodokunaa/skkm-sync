@@ -7,11 +7,6 @@ import { SectionTitle } from "../../components/SectionTitle";
 
 const galleryImages = [
   "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
-  "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
-  "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1200&q=80",
-  "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
-  "https://images.unsplash.com/photo-1516968179101-6ac5a1d1b39f?auto=format&fit=crop&w=1200&q=80",
-  "https://images.unsplash.com/photo-1519985176271-adb1088fa94c?auto=format&fit=crop&w=1200&q=80",
 ];
 
 export default function GalleryPage() {

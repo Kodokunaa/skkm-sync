@@ -1,10 +1,7 @@
-export const history = "Founded in 2015, our organization has grown from a local club into a national leader in esports and outdoor team development. Our story is built on collaboration, innovation, and the relentless pursuit of excellence.";
+export const history = "The SKKM Annual Camp began as a small youth gathering aimed at strengthening faith and fellowship among young believers in Mindoro. Over the years, it has grown into a much-anticipated event that unites churches and youth groups across the region for a time of worship, teaching, and spiritual renewal.";
 
-export const vision = "To become a world-class community where competitive spirits thrive, members are empowered, and champions are developed on and off the arena.";
+export const vision = "To see a generation of Christ-centered youth in Mindoro who are rooted in faith, united in purpose, and active in transforming their communities for God’s glory.";
 
 export const mission = [
-  "Create inclusive events that bridge the gap between esports and real-world teamwork.",
-  "Support athletes and organizers with professional training, mentorship, and resources.",
-  "Promote healthy competition, mental wellness, and creative strategy in every activity.",
-  "Showcase hall of fame excellence while bringing fans closer to the action."
+  "To provide a Christ-centered camp experience that fosters spiritual growth, builds strong relationships, and equips young people to live out their faith boldly in everyday life."
 ];

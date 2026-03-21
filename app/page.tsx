@@ -4,8 +4,11 @@ import { Navbar } from "../components/Navbar";
 import { events } from "../data/events";
 
 const featuredVideos = [
-  { id: "v1", title: "Night Ops XI Trailer", src: "https://www.youtube.com/embed/1a2b3c4d5e", description: "Epic preview for the biggest seasonal showmatch." },
-  { id: "v2", title: "Top Plays Round 1", src: "https://www.youtube.com/embed/6f7g8h9i0j", description: "Most insane highlights from our latest tournament." },
+  {
+    id: "v1",
+    title: "Karapat dapat ka by Hope Filipino Worship",
+    src: "https://www.youtube.com/watch?v=8Gt2m8Z_jHc",
+    description: "The start of everything." },
 ];
 
 export default function Home() {
@@ -16,7 +19,7 @@ export default function Home() {
         <section className="mb-12 rounded-2xl border border-slate-200 dark:border-zinc-800 bg-slate-50 dark:bg-[#0e0e0e] p-8 shadow-[0_0_40px_-20px_rgba(0,0,0,0.1)] dark:shadow-[0_0_40px_-20px_rgba(0,0,0,0.8)] transition-colors duration-300">
           <h1 className="text-4xl font-black tracking-tight text-slate-900 dark:text-white sm:text-6xl">SKKM Sync</h1>
           <p className="mt-4 max-w-2xl text-lg text-slate-700 dark:text-zinc-300">
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Esse ipsum iusto, nemo minima corrupti quia aliquid doloremque obcaecati doloribus pariatur quae suscipit voluptatum sed praesentium sint earum, rerum iure cum voluptate. Atque necessitatibus obcaecati, soluta dignissimos doloremque aspernatur recusandae possimus culpa, officia, debitis dolorum error quas minima commodi voluptatem iste.
+            Samahan ng Kabataang Kristiyano sa Mindoro (SKKM) is a Christian youth organization in Mindoro that fosters spiritual growth, leadership, and unity through camps, fellowships, and outreach—equipping young people to live out their faith and serve their communities.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href="#featured-events" className="rounded-xl bg-indigo-500 px-5 py-2.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-indigo-400">

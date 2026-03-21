@@ -3,24 +3,24 @@ import { SectionTitle } from "../../components/SectionTitle";
 import { CardItem } from "../../components/CardItem";
 
 const presidents = [
-  { name: "Lexi Dane", year: "2024" },
-  { name: "Tariq Oshiro", year: "2023" },
-  { name: "Rae Morgan", year: "2022" },
+  { name: "Leody Formento", year: "2026" },
+  { name: "Philip Opena", year: "2025" },
+  { name: "Leomel Formento", year: "2023" },
 ];
 
 const directors = [
-  { name: "Aria Foster", year: "2024" },
-  { name: "Marcus Kyte", year: "2023" },
+  { name: "Leomel Formento", year: "2026" },
+  { name: "Gener Famorcan", year: "2025" },
+  { name: "Bang Rovera", year: "2024" },
 ];
 
 const bestCampers = [
-  { name: "Inara", year: "2024" },
-  { name: "Volt", year: "2023" },
+  { name: "Charlie", year: "2025",},
+  { name: "Apple", year: "2025" },
 ];
 
 const bestTeams = [
-  { name: "Black Ops", year: "2024" },
-  { name: "Neon Phantoms", year: "2023" },
+  { name: "Team Ruby", year: "2025" },
 ];
 
 function FameGrid({ title, entries }: { title: string; entries: Array<{ name: string; year: string }> }) {

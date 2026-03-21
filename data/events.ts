@@ -5,12 +5,13 @@ export interface EventItem { id: string; title: string; date: string; status: Ev
 export const events: EventItem[] = [
   {
     id: "e100",
-    title: "Night Ops XI",
-    date: "2026-05-10",
+    title: "SKKM Annual Summer Camp",
+    date: "May 26, 2026",
     status: "Upcoming",
-    image: "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=80",
-    description: "A high-level cup focusing on team synergy and advanced tactics."
+    image: "https://scontent.fmnl45-1.fna.fbcdn.net/v/t39.30808-6/653703822_1442430464593720_3456452785352123698_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=2a1932&_nc_ohc=6GFdB_YflZkQ7kNvwExZhpz&_nc_oc=AdpWBmZ_rWc4p_mDrsM9z0WNCbCwuCEk369u3X0U_5y3NLQPbpChHUo6xYtRHk5GyKCqu7vDybdoE4PyrHkcg_ma&_nc_zt=23&_nc_ht=scontent.fmnl45-1.fna&_nc_gid=MAV-exNYlnQ9Zt-cexUrXQ&_nc_ss=7a30f&oh=00_AfxECHSEFQ3HqVa0ITWHqXtQCr0d50AwZvVJw_kzifmTLg&oe=69C3C206",
+    description: "A faith-driven gathering focused on worship, connection, and spiritual development for youth across Mindoro."
   },
+/*
   {
     id: "e101",
     title: "Urban Legends Clash",
@@ -27,4 +28,5 @@ export const events: EventItem[] = [
     image: "https://images.unsplash.com/photo-1596495577886-d920f0dd6de0?auto=format&fit=crop&w=800&q=80",
     description: "Year-end invitational honoring veteran teams in prime condition."
   },
+*/
 ];

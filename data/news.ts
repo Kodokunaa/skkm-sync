@@ -3,16 +3,8 @@ export interface NewsArticle { id: string; title: string; date: string; summary:
 export const news: NewsArticle[] = [
   {
     id: "n1",
-    title: "Championship Preview: Night Ops XI",
-    date: "2026-04-05",
-    summary: "Expert analysis and favorites ahead of our flagship nocturnal event." },
-  {
-    id: "n2",
-    title: "Media Drop: Tier 1 Team Highlights",
-    date: "2026-03-22",
-    summary: "Top performances captured in cinematic gameplay and strategy breakdowns." },
-  {
-    id: "n3",
-    title: "Workshop Program Launch",
-    date: "2026-02-14", summary: "New training tracks announced for aspiring esports athletes and organizers." },
+    title: "Annual SKKM Summer Camp Announced",
+    date: "March 21, 2026",
+    summary: "Samahan ng Kabataang Kristiyano sa Mindoro (SKKM) is excited to announce its Annual Youth Camp, a highly anticipated gathering of young believers from across Mindoro. This event will bring together participants for a time of worship, fellowship, and spiritual growth through inspiring messages, engaging activities, and meaningful connections. The camp aims to strengthen faith, build lasting friendships, and empower the next generation to live out their purpose with passion and commitment.."
+  },
 ];
